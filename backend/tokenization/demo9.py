@@ -17,7 +17,7 @@ token_ids = tokenizer.convert_tokens_to_ids(tokens)
 
 print("\n========== TOKENIZATION RESULT ==========")
 
-print("Original Sentence:", text)
+print("Original Sentence:", text) 
 print("WordPiece Tokens:", tokens)
 print("Token IDs:", token_ids)
 print("Total Tokens:", len(tokens))
